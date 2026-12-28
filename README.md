@@ -1,7 +1,7 @@
 # DCIT 201 Assignment 2 — PHP OOP
 
-- **Name:** Your Name
-- **Student ID:** 12345678
+- **Name:** Antwi Baffour Stein Plange
+- **Student ID:** 22463572
 - **Repository:** https://github.com/plangestein-art/dcit201_Assignment2_php_22463572.git
 - **AI Usage:** Used an AI assistant to review PHP 8 strict typing and structure test cases; all code was inspected and verified locally.
 
